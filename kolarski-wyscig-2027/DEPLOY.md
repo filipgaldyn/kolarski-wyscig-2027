@@ -7,9 +7,11 @@ Strona jest statyczna: HTML, CSS i JavaScript. Nie wymaga serwera ani budowania.
 1. Utwórz nowe repozytorium na GitHubie.
 2. Wypchnij ten projekt do repozytorium.
 3. Wejdź w `Settings -> Pages`.
-4. W sekcji `Build and deployment` ustaw źródło na `GitHub Actions`.
-5. Po pushu workflow `Deploy website to GitHub Pages` opublikuje katalog `kolarski-wyscig-2027/site`.
-6. Link pojawi się w zakładce `Actions` oraz w `Settings -> Pages`.
+4. Najprostsza konfiguracja: w `Build and deployment` wybierz `Deploy from a branch`.
+5. Ustaw branch `master` i folder `/(root)`, potem kliknij `Save`.
+6. GitHub opublikuje główny `index.html`, który przekierowuje do strony w `kolarski-wyscig-2027/site/`.
+
+Alternatywnie można wybrać źródło `GitHub Actions`. Wtedy workflow `Deploy website to GitHub Pages` publikuje bezpośrednio katalog `kolarski-wyscig-2027/site`.
 
 Przykładowe komendy po utworzeniu pustego repo na GitHubie:
 
