@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Kameralny wyścig kolarski / sportive w okolicach Koła, Babiaka, Brdowa i Lubotynia. Planowana pierwsza edycja: maj 2027."
+    >
+    <title>Kolarski Wyścig Krainy Kwitnących Sadów 2027</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar" aria-label="Nawigacja">
+      <a class="brand" href="#start">Kwitnące Sady 2027</a>
+      <nav>
+        <a href="#trasa">Trasa</a>
+        <a href="#plan">Plan</a>
+        <a href="#dolacz">Dołącz</a>
+      </nav>
+    </header>
+
+    <main id="start">
+      <section class="hero" aria-label="Zapowiedź wyścigu">
+        <canvas id="routeCanvas" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="kicker">Koło / Babiak / Brdów / Lubotyń</p>
+          <h1>Kolarski Wyścig Krainy Kwitnących Sadów</h1>
+          <p class="lede">Małe jeziora, dawne odkrywki i drogi nad Wartą. Kameralna pierwsza edycja w formule sportive z pomiarem czasu.</p>
+          <div class="hero-actions" aria-label="Najważniejsze informacje">
+            <a class="primary-button" href="#dolacz">Pokażę Ci pomysł</a>
+            <a class="secondary-button" href="#trasa">Zobacz trasę</a>
+          </div>
+        </div>
+        <dl class="quick-facts" aria-label="Podstawowe dane">
+          <div>
+            <dt>Data</dt>
+            <dd>9 maja 2027</dd>
+          </div>
+          <div>
+            <dt>Dystans</dt>
+            <dd>65-70 km</dd>
+          </div>
+          <div>
+            <dt>Limit</dt>
+            <dd>80 osób</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="intro section-band">
+        <div class="section-grid">
+          <div>
+            <p class="eyebrow">Pierwsza edycja</p>
+            <h2>Mały wyścig, ale z porządnym kręgosłupem.</h2>
+          </div>
+          <p>
+            Chodzi o lokalny, przyjazny wyścig dla znajomych i ludzi z regionu: bez wielkiej spiny, ale z realnym pomiarem czasu,
+            sensowną trasą i zabezpieczeniem. To ma być pilotaż, który da się dobrze zrobić, zapamiętać i powtórzyć rok później.
+          </p>
+        </div>
+      </section>
+
+      <section id="trasa" class="route-section">
+        <div class="section-heading">
+          <p class="eyebrow">Trasa robocza</p>
+          <h2>Pętla inspirowana GPX-em: szybka, lekko pofałdowana, krajobrazowa.</h2>
+        </div>
+        <div class="route-layout">
+          <div class="route-visual" aria-label="Schemat pętli wyścigu">
+            <canvas id="detailCanvas" aria-hidden="true"></canvas>
+            <div class="route-label start">Koło</div>
+            <div class="route-label north">Babiak / Brdów</div>
+            <div class="route-label west">Jeziora i odkrywki</div>
+          </div>
+          <div class="facts-panel">
+            <h3>Parametry z przejazdu referencyjnego</h3>
+            <dl class="stat-list">
+              <div>
+                <dt>Dystans GPX</dt>
+                <dd>66 km</dd>
+              </div>
+              <div>
+                <dt>Przewyższenie</dt>
+                <dd>ok. 422 m</dd>
+              </div>
+              <div>
+                <dt>Wysokość</dt>
+                <dd>101-154 m n.p.m.</dd>
+              </div>
+              <div>
+                <dt>Format</dt>
+                <dd>jedna pętla</dd>
+              </div>
+            </dl>
+            <p>
+              Finalny przebieg można jeszcze spokojnie poprawić. Priorytetem nie jest najładniejsza kreska na mapie,
+              tylko dobra nawierzchnia, mały ruch i skrzyżowania, które da się bezpiecznie zabezpieczyć.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="story section-band">
+        <div class="section-heading">
+          <p class="eyebrow">Klimat wydarzenia</p>
+          <h2>To nie musi być wielka impreza, żeby miało duszę.</h2>
+        </div>
+        <div class="story-grid">
+          <article>
+            <span class="card-mark orchard"></span>
+            <h3>Kwitnące sady</h3>
+            <p>Majowy termin daje naturalną opowieść: wiosna, lokalne drogi i krajobraz, którego nie trzeba udawać dekoracją.</p>
+          </article>
+          <article>
+            <span class="card-mark water"></span>
+            <h3>Małe jeziora</h3>
+            <p>Okolice Brdowa, Lubotynia i Babiaka dodają trasie przerwę od płaskiego schematu: więcej powietrza, zakrętów i widoków.</p>
+          </article>
+          <article>
+            <span class="card-mark mine"></span>
+            <h3>Dawne odkrywki</h3>
+            <p>To mocny lokalny znak. Nie pocztówka, tylko prawdziwy region: rolniczy, poprzemysłowy i ciekawszy, niż wygląda z głównej drogi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="plan" class="timeline-section">
+        <div class="section-heading">
+          <p class="eyebrow">Co dalej</p>
+          <h2>Rok przygotowań rozpisany bez paniki.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time>Maj-lipiec 2026</time>
+            <strong>Ustalamy fundamenty i trasę.</strong>
+            <span>Organizator, data, budżet, 2-3 objazdy i wybór pętli 65-70 km.</span>
+          </li>
+          <li>
+            <time>Sierpień-listopad 2026</time>
+            <strong>Rozmowy i partnerzy.</strong>
+            <span>Miasto Koło, gmina Babiak, powiat, policja, OSP, sponsorzy lokalni i dostawcy.</span>
+          </li>
+          <li>
+            <time>Grudzień 2026 - luty 2027</time>
+            <strong>Regulamin, zapisy, zabezpieczenie.</strong>
+            <span>Landing, lista startowa, medyk, pomiar czasu, wolontariusze i komunikaty.</span>
+          </li>
+          <li>
+            <time>Do 10 marca 2027</time>
+            <strong>Formalne wnioski.</strong>
+            <span>Zgody na wykorzystanie dróg, plan zabezpieczenia i gotowa dokumentacja trasy.</span>
+          </li>
+          <li>
+            <time>9 maja 2027</time>
+            <strong>Start pierwszej edycji.</strong>
+            <span>Limit 80 osób, prosta dekoracja, lokalny poczęstunek i ankieta po wydarzeniu.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="dolacz" class="join-section">
+        <div class="join-copy">
+          <p class="eyebrow">Dla znajomych i pierwszych chętnych</p>
+          <h2>Na razie zbieramy ekipę, uwagi do trasy i ludzi, którzy chcą pomóc.</h2>
+          <p>
+            Jeśli chcesz pojechać, sprawdzić fragment trasy, pomóc przy zabezpieczeniu albo pogadać o sponsorach,
+            odezwij się. Pierwsza edycja ma być mała, więc lepiej budować ją z ludźmi, którzy rozumieją klimat.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3>Status</h3>
+          <p>Pomysł i plan organizacyjny gotowe. Najbliższy krok: objazdy wariantów trasy i rozmowy z lokalnymi partnerami.</p>
+          <a class="primary-button full" href="mailto:?subject=Kolarski%20Wy%C5%9Bcig%20Krainy%20Kwitn%C4%85cych%20Sad%C3%B3w%202027&body=Zobacz%20pomys%C5%82%20na%20kameralny%20wy%C5%9Bcig%20kolarski%20w%20okolicach%20Ko%C5%82a%20w%20maju%202027.">
+            Wyślij znajomemu
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Robocza koncepcja wydarzenia. Data bazowa: 9 maja 2027, termin rezerwowy: 16 maja 2027.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
