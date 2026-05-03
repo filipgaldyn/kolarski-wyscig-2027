@@ -2,11 +2,12 @@
 
 ## Dane z GPX referencyjnego
 
-Plik źródłowy: `C:\Users\UPWr\Downloads\Lunch_Ride (1).gpx`
+Plik źródłowy: `C:\Users\UPWr\Downloads\WW do rozbudowy.gpx`
 
-- Dystans: około 66 km.
-- Przewyższenie: około 422 m.
-- Zakres wysokości: około 101-154 m n.p.m.
+- Strava: https://www.strava.com/routes/3485186336217096646
+- Dystans: około 70,1 km.
+- Przewyższenie: około 368 m.
+- Zakres wysokości: około 82-127 m n.p.m.
 - Charakter: pętla w rejonie Koło / Babiak / Brdów / Lubotyń.
 
 ## Kryteria wyboru finalnej trasy
@@ -78,4 +79,3 @@ Uzupełnić po objazdach:
 - Numer alarmowy wydarzenia.
 - Komunikat techniczny dla uczestników.
 - Komunikat dla mieszkańców i kierowców.
-

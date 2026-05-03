@@ -313,12 +313,45 @@ footer p {
 }
 
 .facts-panel,
-.contact-card {
+.contact-card,
+.strava-panel {
   padding: 28px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--white);
   box-shadow: 0 14px 42px rgba(26, 31, 28, 0.08);
+}
+
+.strava-panel {
+  width: min(1120px, 100%);
+  margin: 24px auto 0;
+  display: grid;
+  grid-template-columns: minmax(300px, 0.75fr) minmax(360px, 1.25fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.strava-panel p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.strava-panel .primary-button {
+  margin-top: 8px;
+}
+
+.strava-embed {
+  min-height: 430px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f1efe8;
+}
+
+.strava-embed iframe,
+.strava-embed-placeholder {
+  width: 100%;
+  min-height: 430px;
 }
 
 .stat-list {
@@ -526,6 +559,7 @@ footer p {
 
   .section-grid,
   .route-layout,
+  .strava-panel,
   .story-grid,
   .timeline li,
   .materials-grid,

@@ -11,7 +11,8 @@ Pakiet organizacyjny dla pierwszej, pilotażowej edycji luźnego wyścigu kolars
 - Format: sportive z pomiarem czasu
 - Skala pierwszej edycji: 50-80 uczestników
 - Start/meta: Koło
-- Trasa: jedna pętla 65-70 km
+- Trasa: jedna pętla około 70 km
+- Strava: https://www.strava.com/routes/3485186336217096646
 - Charakter: lokalny, przyjazny, dobrze zabezpieczony, bez ambicji robienia od razu dużej imprezy
 
 ## Jak używać tych plików
